@@ -1,0 +1,16 @@
+0xe0:
+  path: /xyz/openbmc_project/sensors/temperature/InletTemp
+  serviceInterface: 
+  sensorType: 0x01
+  sensorReadingType: 0x01
+  readingType: readingData
+  entityID: 0x7
+  bExp: 0
+  
+  interfaces:
+    xyz.openbmc_project.Sensor.Value:
+      Value:
+        Offsets:
+          255:
+            type: double
+

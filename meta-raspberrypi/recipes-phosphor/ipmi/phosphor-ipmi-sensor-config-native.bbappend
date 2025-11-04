@@ -1,0 +1,1 @@
+OBMC_IPMI_SENSORS_PROVIDERS:append:raspberrypi4-64 = " raspberrypi-ipmi-oem-sensor-inventory-native"

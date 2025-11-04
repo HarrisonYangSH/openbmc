@@ -1,0 +1,21 @@
+1: &TEMP_DEFAULTS
+  path: /xyz/openbmc_project/sensors/temperature/InletTemp
+  serviceInterface: org.freedesktop.DBus.Properties
+  unit: xyz.openbmc_project.Sensor.Value.Unit.DegreesC
+  sensorType: 0x01
+  sensorReadingType: 0x01
+  readingType: readingData
+  entityID: 0x7
+  entityInstance: 1
+  bExp: 0
+  multiplierM: 1
+  mutability: Mutability::Read
+  offsetB: 0
+  sensorNamePattern: nameLeaf
+  interfaces:
+    xyz.openbmc_project.Sensor.Value:
+      Value:
+        Offsets:
+          255:
+            type: double
+

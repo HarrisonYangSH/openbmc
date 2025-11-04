@@ -1,0 +1,32 @@
+[
+    {
+        "Desc": {
+            "Name": "InletTemp",
+            "SensorType": "temperature",
+            "MaxValue": 127.0,
+            "MinValue": -128.0
+        },
+        "Threshold": {
+            "CriticalHigh": 90,
+            "CriticalLow": 20,
+            "WarningHigh": 70,
+            "WarningLow": 30
+        },
+        "Associations": [
+            [
+                "chassis",
+                "all_sensors",
+                "/xyz/openbmc_project/inventory/system/board/Raspberry_Pi_Motherboard"
+            ]
+        ],
+        "Params": {
+            "ConstParam": [
+                {
+                    "ParamName": "P1",
+                    "Value": 1.1
+                }
+            ]
+        },
+        "Expression": "P1"
+    }
+]

@@ -12,4 +12,5 @@ RDEPENDS:${PN}-extras:append:openbmc-phosphor = " \
         dbus-sensors \
         entity-manager \
         ipmitool \
+        phosphor-virtual-sensor \
         "
