@@ -1,0 +1,6 @@
+{
+  "Exposes": [],
+  "Name": "Raspberry Pi Motherboard",
+  "Probe": "TRUE",
+  "Type": "Board"
+}
