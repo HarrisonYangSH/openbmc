@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "leds": [
+    {
+      "group": "bmc_booted",
+      "members": [
+      ],
+      "Priority": 0
+    },
+    {
+      "group": "power_on",
+      "members": [
+      ]
+    }
+  ]
+}
