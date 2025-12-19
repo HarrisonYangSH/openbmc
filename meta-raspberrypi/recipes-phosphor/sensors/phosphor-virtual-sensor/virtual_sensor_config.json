@@ -19,14 +19,6 @@
                 "/xyz/openbmc_project/inventory/system/board/Raspberry_Pi_Motherboard"
             ]
         ],
-        "Params": {
-            "ConstParam": [
-                {
-                    "ParamName": "P1",
-                    "Value": 1.1
-                }
-            ]
-        },
-        "Expression": "P1"
+        "Expression": "40"
     }
 ]
